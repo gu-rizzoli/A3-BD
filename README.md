@@ -36,7 +36,8 @@ sql/
   06_dados_teste.sql     dados fictícios (5 produtores, 12 lotes, 13 remessas...)
   07_relatorios.sql      8 consultas de indicadores (R1 a R8)
   08_testes_regras.sql   12 testes que provam as regras (alguns DEVEM dar erro)
-  09_queries_apresentacao.sql  roteiro de queries para rodar ao vivo + modelos para perguntas
+  09_queries_apresentacao.sql  as 5 queries da apresentação
+  10_queries_extras.sql  consultas adicionais (JOINs, GROUP BY, subconsultas, índices, permissões)
 docs/
   plano-do-trabalho.md   divisão de tarefas, roteiro do relatório e da apresentação
   der/                   DER conceitual e lógico (PNG/PDF/SVG) + esquema relacional
@@ -58,7 +59,7 @@ mysql -u root -p -t --force < 08_testes_regras.sql   # --force: continua após o
 No **MySQL Workbench**:
 
 1. Abra `00_banco_completo.sql` e execute o arquivo inteiro (raio ⚡). Isso cria a base limpa.
-2. Abra `09_queries_apresentacao.sql` (ou o `07` / `08`), coloque o cursor dentro de uma query e aperte **Ctrl+Enter** para rodar só ela.
+2. Abra `09_queries_apresentacao.sql` (ou o `07`, `08` ou `10`), coloque o cursor dentro de uma query e aperte **Ctrl+Enter** para rodar só ela.
 
 > Para gerar o DER visual no Workbench: *Database → Reverse Engineer* no banco `rastreio_organicos`.
 
